@@ -1,32 +1,25 @@
-# Adventure Travel Blog
+# Adventure
 
-A personal travel blog built with Next.js, Markdown, and TypeScript. Share your adventures through beautifully formatted blog posts.
+A travel blog with photos and short posts about places. Built with Next.js, TypeScript and Tailwind CSS. Every page is static.
 
-## Features
+Posts are Markdown files in `_posts`, and photos are in `public/assets/blog`.
 
-- 📝 Write posts in Markdown
-- 🖼 Support for cover images
-- 📱 Responsive design
-- 🚀 Fast page loads with Next.js
-- 🎨 Tailwind CSS styling
-- 📅 Date formatting
-- 🔍 SEO optimized
+## Run it
 
-## Tech Stack
-
-- Next.js
-- TypeScript
-- Markdown with Gray Matter
-- Tailwind CSS
-- Date-fns
-- ESLint
-
-## Getting Started
+You need Node.js and pnpm.
 
 ```bash
-
-# Install dependencies
 pnpm install
-
-# Start development server
 pnpm dev
+```
+
+Then open http://localhost:3000.
+
+## Checks
+
+```bash
+pnpm run typecheck
+pnpm run build
+```
+
+There are no automated tests. [docs/pages.md](docs/pages.md) lists what to check by hand, and [docs/plan.md](docs/plan.md) has the current state and next steps.
